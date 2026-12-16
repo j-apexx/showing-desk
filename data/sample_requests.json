@@ -1,0 +1,50 @@
+[
+  {
+    "id": "S1",
+    "buyer_name": "Carlos Ramirez",
+    "contact": "carlos.ramirez@example.com",
+    "message": "Hi, I'd love to see the 3-bed on Maple Ave sometime Thursday after 4, or Saturday morning. My wife only speaks Spanish so the agent needs to speak Spanish too. Thanks! - Carlos"
+  },
+  {
+    "id": "S2",
+    "buyer_name": "Emily Chen",
+    "contact": "+1-917-555-0142",
+    "message": "Can I see the condo downtown on Saturday morning? Thanks, Emily"
+  },
+  {
+    "id": "S3",
+    "buyer_name": "Jordan Blake",
+    "contact": "jordan.blake@example.com",
+    "message": "Is anyone free to show me 63 Lefferts Ave this Sunday around 9pm? I work late on weekdays."
+  },
+  {
+    "id": "S4",
+    "buyer_name": "Mei Lin",
+    "contact": "mei.lin@example.com",
+    "message": "Hello, I'm interested in the townhouse at 15 Carroll Street. My parents will come along and they only speak Mandarin, so we need a Mandarin-speaking agent. Any weekday evening in the next two weeks works for us."
+  },
+  {
+    "id": "S5",
+    "buyer_name": "Daniel Brooks",
+    "contact": "+1-347-555-0199",
+    "message": "Could I see 37 Prospect Place on Wednesday at 10am?"
+  },
+  {
+    "id": "S6",
+    "buyer_name": "Tom Nguyen",
+    "contact": "tom.nguyen@example.com",
+    "message": "Hi! I'm interested in 501 7th Ave #3. When can I see it?"
+  },
+  {
+    "id": "S7",
+    "buyer_name": "Lucia Fernandez",
+    "contact": "lucia.fernandez@example.com",
+    "message": "Hola, me gustaría ver el apartamento 4C en 1190 Maple Ave el martes por la tarde. ¡Gracias! Lucía"
+  },
+  {
+    "id": "S8",
+    "buyer_name": "Kevin O'Brien",
+    "contact": "kevin.obrien@example.com",
+    "message": "Is the 3 bedroom on Mapel Avenue still available? I'd like to see it Saturday afternoon."
+  }
+]

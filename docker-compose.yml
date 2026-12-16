@@ -1,0 +1,20 @@
+# PostgreSQL for ShowingDesk. Add your backend/frontend services to this file.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: showingdesk
+      POSTGRES_PASSWORD: showingdesk
+      POSTGRES_DB: showingdesk
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U showingdesk -d showingdesk"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  db_data:
